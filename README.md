@@ -4,6 +4,13 @@ Blender scripts that remove the duplicate **inner mesh shell** ("internal hullin
 
 ## The problem
 
+Problem
+<img width="468" height="542" alt="image" src="https://github.com/user-attachments/assets/3a37fd96-911e-4a95-84b5-667fb76856bc" />
+
+Solution
+<img width="687" height="787" alt="image" src="https://github.com/user-attachments/assets/2bc88ad7-3e3d-4478-969b-8ef8ed4dc463" />
+
+
 Meshes coming out of Trellis 2 / pixal3d frequently have a second, interior copy of the surface hidden just underneath the outer skin - visible in wireframe as a dense tangle of extra geometry (see the reports below). There is **no flag in Trellis's own remeshing code that turns this off** - the double wall is inherent to how the narrow-band UDF is dual-contoured. It has to be removed afterward.
 
 Reported and discussed here:
